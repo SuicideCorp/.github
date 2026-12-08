@@ -1,1 +1,3 @@
 # SuicideCorp
+
+The collective works
